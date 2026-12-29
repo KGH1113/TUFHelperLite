@@ -6,7 +6,7 @@
     "version": "0.2.0",
     "workspace": false,
     "private": true,
-    "runtimeDependency": "2.1.0"
+    "runtimeDependency": "2.3.0"
   },
   "csharp": {
     "output": "../TUFHelperLite/Presentation/Ipc/Generated",

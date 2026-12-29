@@ -60,7 +60,7 @@ automatically after a lost connection.
 
 The contract source is `ipc/main.tsp` in this repository. Generated C# is
 compiled into the mod; the generated TypeScript package is pinned in the
-frontend's `vendor/` directory. The frontend installs `adofai-ipc@2.1.0` from npm with
+frontend's `vendor/` directory. The frontend installs `adofai-ipc@2.3.0` from npm with
 an exact version and lockfile integrity. Each repository builds independently.
 
 ### Updating the contract
@@ -72,7 +72,7 @@ npm --prefix ipc run check
 TUFHELPER_LITE_SKIP_INSTALL=1 ./scripts/run.sh build
 ```
 
-Generation uses the 2.1.0 tool archive in `vendor/adofai-ipc-typespec/`.
+Generation uses the 2.3.0 tool archive in `vendor/adofai-ipc-typespec/`.
 Copy the complete `ipc/generated/typescript/` directory to the frontend's
 `vendor/tufhelper-ipc/` directory, then run `npm ci`, `npm run sdk:check` and
 `npm run test:ipc` in that repository. `source.json`
@@ -88,7 +88,7 @@ Required at runtime:
 
 - A Dance of Fire and Ice
 - UnityModManager
-- ADOFAI-IPC 2.1.0 DLL bundle included with the mod (contract major 1, wire major 3).
+- ADOFAI-IPC 2.3.0 DLL bundle included with the mod (contract major 1, wire major 3).
 - TUFHelperLite installed under the ADOFAI `Mods/TUFHelperLite` directory
 
 ## Build
@@ -111,7 +111,7 @@ Validate the shell workflow:
 ./scripts/run.sh check
 ```
 
-Local builds verify `vendor/adofai-ipc-runtime/SHA256SUMS`. The SDK is packaged under `Assets/IpcMigration/` and promoted to the mod root before the core starts. IPC minimum runtime 2.0.0 and required capabilities are checked before feature registration. Disabling the mod disposes its registration and keeps the process host running.
+Local builds verify `vendor/adofai-ipc-runtime/SHA256SUMS`. The SDK is packaged under `Assets/IpcMigration/` and promoted to the mod root before the core starts. IPC minimum runtime 2.1.0 and required capabilities are checked before feature registration. Disabling the mod disposes its registration and keeps the process host running.
 
 The package command creates both `build/TUFHelperLite.zip` and
 `build/TUFHelperLite.zip.sha256`. Upload both files, without renaming them, to a

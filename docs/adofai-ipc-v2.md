@@ -2,7 +2,7 @@
 
 The `tufhelperlite` feature message major is 1.
 
-The mod bundles ADOFAI-IPC product version 2.1.0, contract major 1 with assembly identity 1.0.0.0, and WebSocket wire major 3. The DLLs, manifest, MIT license, source revision and SHA-256 values are committed under `vendor/adofai-ipc-runtime`. The browser installs the exact `adofai-ipc@2.1.0` npm package with registry integrity pinned in its lockfile.
+The mod bundles ADOFAI-IPC product version 2.3.0, contract major 1 with assembly identity 1.0.0.0, and WebSocket wire major 3. The DLLs, manifest, MIT license, source revision and SHA-256 values are committed under `vendor/adofai-ipc-runtime`. The browser installs the exact `adofai-ipc@2.3.0` npm package with registry integrity pinned in its lockfile.
 
 The mod references only Contracts and Loader. `Info.json` invokes the mod's own entry point. Loader selects one compatible stable runtime from `Mods/<mod>/ipc/manifest.json`; it checks the minimum runtime and required capabilities. Registration disposal cancels that feature's work and removes its subscriptions without stopping the process host. Active SDK installations do not run dependency installation or UMM activation. The public ZIP temporarily retains genuine legacy bootstrap controls so the published 0.1.9 updater can accept it.
 
